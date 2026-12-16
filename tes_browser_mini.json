@@ -1,0 +1,20 @@
+{
+    "Ads": [
+        {
+            "description": "Mode 1 = Legacy without additional cooldown. Mode 2 = Optimized with cooldown and controlled interstitial placement.",
+            "on_off_ads": "on",
+            "ads_mode": 1,
+            "banner_type": "admob",
+            "inters_type": "admob",
+            "admob_banner": "ca-app-pub-3940256099942544/6300978111",
+            "admob_inters": "ca-app-pub-3940256099942544/1033173712",
+            "interval_inters": 10,
+            "cooldown_description": "All cooldown values apply only to ads_mode 2 and use milliseconds.",
+            "interstitial_cooldown_ms": 15000,
+            "app_open_to_interstitial_ms": 15000,
+            "interstitial_to_app_open_ms": 30000,
+            "app_open_cooldown_ms": 60000,
+            "app_open_min_background_ms": 30000
+        }
+    ]
+}
