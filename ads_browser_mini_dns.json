@@ -1,0 +1,5 @@
+{
+    "description": "Remote configuration for Browser Mini Secure DNS",
+    "secure_dns_enabled": true,
+    "secure_dns_default": true
+}
